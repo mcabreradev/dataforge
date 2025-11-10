@@ -110,7 +110,7 @@
     "@vitest/coverage-v8": "^4.0.2",
     "@vitest/ui": "^4.0.2",
     "doctoc": "^2.2.1",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.0",
     "tsup": "^8.5.0",
     "typescript": "^5.7.0",
     "vitest": "^4.0.2"
